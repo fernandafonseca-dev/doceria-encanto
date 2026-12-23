@@ -4,7 +4,7 @@ Website for an artisan confectionery in São José dos Campos, Brazil. The page 
 
 🔗 **Live site:** [doceriaana.netlify.app](https://doceriaana.netlify.app/)
 
-![Home page with a dessert cup being filled](home.jpg)
+![Home page with a dessert cup being filled](docs/home.jpg)
 
 ## ✨ Features
 
@@ -14,7 +14,7 @@ Website for an artisan confectionery in São José dos Campos, Brazil. The page 
 - Section for companies and events, with a quote request
 - Step-by-step guide on how to order
 
-![Menu with category filters](menu.jpg)
+![Menu with category filters](docs/menu.jpg)
 
 ## 🛠️ Technologies
 
@@ -22,8 +22,16 @@ Website for an artisan confectionery in São José dos Campos, Brazil. The page 
 
 HTML5 · CSS3 · JavaScript · Three.js · Netlify
 
+## 🚀 How to run
+
+The site uses static files and needs no installation. From the project folder, start a local server:
+
+```bash
+npx serve .
+```
+
+Open the address shown in the terminal.
+
 ## 📫 Contact
 
 **Want a website for your business?** [Email](mailto:fernandafonseca.fatec@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fernanda-fonseca-37b9893b6/) · [Portfolio](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613004/)
-
-> This repository presents the project. The source code is not included.

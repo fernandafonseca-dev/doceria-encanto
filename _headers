@@ -1,0 +1,9 @@
+# Cache no navegador (Netlify). Os quadros das animações e as fotos quase nunca mudam:
+# o navegador guarda por 7 dias e, depois disso, ainda usa a cópia enquanto confere se há versão nova.
+# Se trocar uma imagem mantendo o mesmo nome, visitantes que já abriram o site podem ver a antiga por até 7 dias
+# (para evitar, salve com outro nome e atualize o index.html).
+/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/js/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=86400
